@@ -1,6 +1,11 @@
 # EFANCY LLC
 
-We build data checks for small teams that work with invoices, supplier quotes and sales reports. Here are five examples you can run with fictional records.
+We build interactive calculators and check business records for small teams. Here are two examples you can try with fictional data.
+
+- **[Plan two visits](https://efancyllc.github.io/last-bonus-day/)**. Both visits fall on Thursdays. Skip the later highlighted date and both visits move a week earlier. Use the next month arrow if needed. [Source and offline copy](https://github.com/efancyllc/last-bonus-day)
+- **[Read a one-page payout review (PDF)](https://invoice-row-check.reassuringpineapple64.chatgpt.site/processor-review-example.pdf)**. The payout and the bank deposit both say `OUT-22`. The payout is USD 325 and the deposit is USD 320. The review flags the USD 5 difference for follow-up. [Try the reconciliation tool](https://invoice-row-check.reassuringpineapple64.chatgpt.site/stripe-paypal-reconciliation)
+
+[双语用券日历](https://efancyllc.github.io/last-bonus-day/)能倒推最晚使用日期。[英文对账样本](https://invoice-row-check.reassuringpineapple64.chatgpt.site/processor-review-example.pdf)展示如何查出编号相同、金额相差 5 美元的两条记录。
 
 ## Can two exports match to the cent and still be wrong?
 
