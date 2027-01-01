@@ -30,6 +30,8 @@ Both copies of invoice `M-105` have four lines, the same set of SKUs and a total
 
 ## Work with us · 项目咨询
 
+Reviewing payouts? [See the proposed USD 29 scope and sample](https://invoice-row-check.reassuringpineapple64.chatgpt.site/request?for=clearing&via=github). One provider, one USD period, up to 20 redacted payouts and 20 bank credits. Confirm price and timing before any work.
+
 For a quote, email **[info@efancyllc.com](mailto:info@efancyllc.com)** with a fictional example, the result you expect and how often you run the task. Plain text is enough. Please omit client data, credentials, screenshots and payment details.
 
 我们可以帮你核对发票明细、比较供应商报价，或检查不同门店的报表权限。比如，同一款商品原来每箱 12 件、24 美元，现在每箱 10 件、22 美元。买 60 件，实际要多付 12 美元。想把这类核对工作自动化，可以用中文来信，写一行虚构数据、预期结果和使用频率即可。请勿发送真实客户资料、密码或支付信息。
