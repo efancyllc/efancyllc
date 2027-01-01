@@ -31,13 +31,13 @@ Both copies of invoice `M-105` have four lines, the same set of SKUs and a total
 
 ## Work with us · 项目咨询
 
-**One-form QA pilot · USD 125 proposed.** On an agreed test page, we check a normal submission, a double tap and a simulated lost response. You get a short recording, steps to reproduce each issue and a prioritized fix list. [Ask about a form check](mailto:info@efancyllc.com?subject=Form%20QA%20pilot) with the expected behavior. Please leave out real submissions and passwords.
+**One-form QA pilot · USD 125 proposed.** On an agreed test page, we check a normal submission, a double tap and a simulated lost response. You get a short recording, steps to reproduce each issue and a prioritized fix list. [See a sample finding or request a reply](https://clean-visit-math.reassuringpineapple64.chatgpt.site/request?for=receipt&via=github). You can also [email us](mailto:info@efancyllc.com?subject=Form%20QA%20pilot). Use fictional data only. Please leave out passwords and test links.
 
 Reviewing payouts? [See the proposed USD 29 scope and sample](https://invoice-row-check.reassuringpineapple64.chatgpt.site/request?for=clearing&via=github). One provider, one USD period, up to 20 redacted payouts and 20 bank credits. Confirm price and timing before any work.
 
 For a quote, email **[info@efancyllc.com](mailto:info@efancyllc.com)** with a fictional example, the result you expect and how often you run the task. Plain text is enough. Please omit client data, credentials, screenshots and payment details.
 
-单个表单测试预估 125 美元，覆盖正常提交、重复点击和模拟回执丢失，交付录屏、复现步骤和修复建议。
+单个表单测试预估 125 美元，覆盖正常提交、重复点击和模拟回执丢失，交付录屏、复现步骤和修复建议。[查看示例或申请回信](https://clean-visit-math.reassuringpineapple64.chatgpt.site/request?for=receipt&via=github)，也可以直接用中文邮件咨询。请勿附上真实客户资料或登录信息。
 
 我们也可以帮你核对发票明细、比较供应商报价，或检查不同门店的报表权限。比如，同一款商品原来每箱 12 件、24 美元，现在每箱 10 件、22 美元。买 60 件，实际要多付 12 美元。想把这类核对工作自动化，可以用中文来信，写一行虚构数据、预期结果和使用频率即可。请勿发送真实客户资料、密码或支付信息。
 
