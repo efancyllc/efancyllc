@@ -1,11 +1,12 @@
 # EFANCY LLC
 
-We build interactive calculators and check business records for small teams. Here are two examples you can try with fictional data.
+We test web forms and build calculators for small teams. Try these examples with fictional data.
 
+- **[Find a lost form receipt](https://efancyllc.github.io/form-receipt-lab/)**. The repair desk saved your request, but you saw no confirmation. Compare looking up the receipt with submitting again. Download the event log to see which choice creates a second job. [Playwright tests](https://github.com/efancyllc/form-receipt-lab/blob/main/tests/browser.mjs)
 - **[Plan two visits](https://efancyllc.github.io/last-bonus-day/)**. Both visits fall on Thursdays. Skip the later highlighted date and both visits move a week earlier. Use the next month arrow if needed. [Source and offline copy](https://github.com/efancyllc/last-bonus-day)
 - **[Read a one-page payout review (PDF)](https://invoice-row-check.reassuringpineapple64.chatgpt.site/processor-review-example.pdf)**. The payout and the bank deposit both say `OUT-22`. The payout is USD 325 and the deposit is USD 320. The review flags the USD 5 difference for follow-up. [Try the reconciliation tool](https://invoice-row-check.reassuringpineapple64.chatgpt.site/stripe-paypal-reconciliation)
 
-[双语用券日历](https://efancyllc.github.io/last-bonus-day/)能倒推最晚使用日期。[英文对账样本](https://invoice-row-check.reassuringpineapple64.chatgpt.site/processor-review-example.pdf)展示如何查出编号相同、金额相差 5 美元的两条记录。
+[表单测试](https://efancyllc.github.io/form-receipt-lab/)演示提交后没看到回执，再点一次会发生什么。[双语用券日历](https://efancyllc.github.io/last-bonus-day/)能倒推最晚使用日期。[英文对账样本](https://invoice-row-check.reassuringpineapple64.chatgpt.site/processor-review-example.pdf)展示如何查出编号相同、金额相差 5 美元的两条记录。
 
 ## Can two exports match to the cent and still be wrong?
 
@@ -30,10 +31,14 @@ Both copies of invoice `M-105` have four lines, the same set of SKUs and a total
 
 ## Work with us · 项目咨询
 
+**One-form QA pilot · USD 125 proposed.** On an agreed test page, we check a normal submission, a double tap and a simulated lost response. You get a short recording, steps to reproduce each issue and a prioritized fix list. [Ask about a form check](mailto:info@efancyllc.com?subject=Form%20QA%20pilot) with the expected behavior. Please leave out real submissions and passwords.
+
 Reviewing payouts? [See the proposed USD 29 scope and sample](https://invoice-row-check.reassuringpineapple64.chatgpt.site/request?for=clearing&via=github). One provider, one USD period, up to 20 redacted payouts and 20 bank credits. Confirm price and timing before any work.
 
 For a quote, email **[info@efancyllc.com](mailto:info@efancyllc.com)** with a fictional example, the result you expect and how often you run the task. Plain text is enough. Please omit client data, credentials, screenshots and payment details.
 
-我们可以帮你核对发票明细、比较供应商报价，或检查不同门店的报表权限。比如，同一款商品原来每箱 12 件、24 美元，现在每箱 10 件、22 美元。买 60 件，实际要多付 12 美元。想把这类核对工作自动化，可以用中文来信，写一行虚构数据、预期结果和使用频率即可。请勿发送真实客户资料、密码或支付信息。
+单个表单测试预估 125 美元，覆盖正常提交、重复点击和模拟回执丢失，交付录屏、复现步骤和修复建议。
+
+我们也可以帮你核对发票明细、比较供应商报价，或检查不同门店的报表权限。比如，同一款商品原来每箱 12 件、24 美元，现在每箱 10 件、22 美元。买 60 件，实际要多付 12 美元。想把这类核对工作自动化，可以用中文来信，写一行虚构数据、预期结果和使用频率即可。请勿发送真实客户资料、密码或支付信息。
 
 <sub>Created with AI assistance. We ran these examples locally with synthetic inputs.</sub>
